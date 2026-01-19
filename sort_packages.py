@@ -1,4 +1,8 @@
-def sort_packages(width, height, length, mass: int) -> str:
+def sort(width, height, length, mass: int) -> str:
+    # non-neg inputs
+    if min(width, height, length, mass) < 0:
+        raise ValueError("Inputs must be non-negative")
+
     # determine if the package is bulky
     volume = width * height * length
     bulky = volume >= 1_000_000 or max(width, height, length) >= 150
