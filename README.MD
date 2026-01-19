@@ -15,8 +15,9 @@ A Python function that dispatches packages to the correct handling stack based o
 ## Usage
 ```bash
 python sort_packages.py
+```
 
 ## Run tests with:
 ```bash
 python test_sort_packages.py
-
+```
